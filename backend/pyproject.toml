@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "receipt-iq"
+version = "0.1.0"
+description = "AI-powered personal finance tool that extracts, classifies, and analyzes receipts and bank statements."
+dependencies = [
+    "fastapi (>=0.135.1,<0.136.0)",
+    "uvicorn (>=0.41.0,<0.42.0)",
+    "sqlmodel (>=0.0.37,<0.0.38)",
+    "alembic (>=1.18.4,<2.0.0)"
+
+]
+requires-python = ">=3.11"
